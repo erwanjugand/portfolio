@@ -17,7 +17,7 @@ const icon = useIcon(
 </template>
 
 <style lang="scss">
-.icon {
+:where(.icon) {
   height: 1em;
 }
 </style>
