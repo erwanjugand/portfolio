@@ -1,6 +1,6 @@
 {
   "private": true,
-  "packageManager": "pnpm@12.30.1",
+  "packageManager": "pnpm@12.31.0",
   "type": "module",
   "scripts": {
     "analyze": "nuxt analyze",
@@ -52,14 +52,14 @@
     "nuxt-umami": "3.2.1",
     "prettier": "3.10.3",
     "sass-embedded": "1.109.0",
-    "stylelint": "18.2.0",
+    "stylelint": "18.3.0",
     "svgo": "4.1.0",
     "the-new-css-reset": "1.11.3",
     "typescript": "6.0.3",
-    "vite": "8.4.4",
+    "vite": "8.4.6",
     "vitest": "5.1.2",
-    "vue": "3.5.47",
-    "vue-tsc": "3.4.3",
-    "wrangler": "4.176.0"
+    "vue": "3.5.48",
+    "vue-tsc": "3.4.4",
+    "wrangler": "4.177.0"
   }
 }
